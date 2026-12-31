@@ -1,0 +1,15 @@
+# Credentials and deployment-specific config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.tfstate
+*.tfstate.*
+.aws/
+db.php
+# Local artifacts
+.DS_Store
+Thumbs.db
+*.log
